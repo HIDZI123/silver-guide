@@ -1,0 +1,36 @@
+chrome_user_data 
+.venv
+
+# Environment variables and sensitive files
+.env
+.env.local
+.env.production
+.env.staging
+*.env
+
+# API keys and credentials  
+api_keys.txt
+credentials.json
+secrets.txt
+
+# Session and authentication files
+leetcode_cookies.pkl
+leetcode_session.json
+session_data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
